@@ -1,0 +1,6 @@
+if SHIELD_PEDALDART
+
+config ZMK_PEDALDART
+    default "PedalDart"
+
+endif

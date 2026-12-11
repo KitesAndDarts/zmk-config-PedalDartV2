@@ -1,0 +1,18 @@
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/keys.h>
+#include <dt-bindings/zmk/bt.h>
+
+/ {
+    keymap {
+            compatible = "zmk.keymap";
+
+            base_layer {
+                bindings = <
+                    &kp left
+                    &kp space &kp right &kp up &kp left &kp down 
+                    &kp space
+                    &kp right
+                >;
+            };
+    };
+};
