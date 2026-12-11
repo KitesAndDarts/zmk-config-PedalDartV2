@@ -1,2 +1,2 @@
 config SHIELD_PEDALDART
-    def_bool $(shields_list_contains, PedalDart)
+    def_bool $(shields_list_contains,PedalDart)
