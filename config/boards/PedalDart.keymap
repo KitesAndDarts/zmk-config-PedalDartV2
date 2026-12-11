@@ -4,15 +4,15 @@
 
 / {
     keymap {
-            compatible = "zmk.keymap";
+        compatible = "zmk,keymap";
 
-            base_layer {
-                bindings = <
-                    &kp left
-                    &kp space &kp right &kp up &kp left &kp down 
-                    &kp space
-                    &kp right
-                >;
-            };
+        base_layer {
+            bindings = <
+                &kp LEFT
+                &kp SPACE &kp RIGHT &kp UP &kp LEFT &kp DOWN 
+                &kp SPACE
+                &kp RIGHT
+            >;
+        };
     };
 };
